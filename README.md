@@ -57,9 +57,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name:** ____________________________
+Name: Manoj R
 
-**Register No:** ______________________
+Register No: 212225040225
 
 ## Output
 
